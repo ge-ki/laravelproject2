@@ -1,0 +1,19 @@
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 310px;
+    height: 100vh;
+    overflow-y: auto;
+    background: #05090c;
+    color: white;
+}
+
+.trainer-main {
+    margin-left: 310px;
+    min-height: 100vh;
+    padding: 25px;
+}
+.main-content{
+    margin-right: -10px;
+}

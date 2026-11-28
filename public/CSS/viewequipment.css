@@ -1,0 +1,8 @@
+.equipment-picture {
+    display: block;
+    width: 65px;
+    height: 65px;
+    margin: auto;
+    border-radius: 4px;
+    object-fit: cover;
+}

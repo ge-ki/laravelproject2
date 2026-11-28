@@ -1,0 +1,248 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f2f4f5;
+    font-family: Arial, sans-serif;
+}
+
+.member-dashboard {
+    margin-left: 310px; /* Match your sidebar width */
+    min-height: 100vh;
+    color: #34495e;
+}
+
+.member-dashboard-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 48px;
+    padding: 12px 25px;
+    border-bottom: 1px solid #e5e5e5;
+    background: white;
+    color: #999;
+    font-size: 13px;
+}
+
+.member-dashboard-topbar form {
+    margin: 0;
+}
+
+.member-dashboard-logout {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background: transparent;
+    color: #555;
+    font: inherit;
+    cursor: pointer;
+}
+
+.member-dashboard-logout i {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #4718d9;
+    color: white;
+}
+
+.member-dashboard-content {
+    padding: 25px;
+}
+
+.member-dashboard-welcome {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.member-dashboard-welcome > i {
+    color: #d75e48;
+    font-size: 60px;
+}
+
+.member-dashboard-welcome h1 {
+    margin: 0 0 6px;
+    font-size: 23px;
+}
+
+.member-dashboard-welcome p,
+.member-report-heading p {
+    margin: 0;
+    color: #999;
+    font-size: 13px;
+}
+
+.member-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.member-stat {
+    padding: 22px 18px;
+    border-radius: 5px;
+    background: white;
+    box-shadow: 0 3px 16px rgb(0 0 0 / 3%);
+}
+
+.member-stat > i {
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.member-stat > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.member-stat span {
+    color: #999;
+    font-size: 12px;
+}
+
+.member-stat strong {
+    font-size: 23px;
+}
+
+.trainer-icon {
+    color: #aa9024;
+}
+
+.equipment-icon {
+    color: #d45c45;
+}
+
+.package-icon {
+    color: #c35242;
+}
+
+#member-update-status {
+    margin: 15px 0 25px;
+    color: #777;
+    font-size: 12px;
+}
+
+.member-report-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.member-report-card {
+    min-width: 0;
+    padding: 22px;
+    border-radius: 5px;
+    background: white;
+}
+
+.member-report-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.member-report-heading h2 {
+    margin: 0 0 5px;
+    font-size: 21px;
+}
+
+.report-badge,
+.personal-badge {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 50% 0 50% 50%;
+    color: white;
+}
+
+.report-badge {
+    background: #ffbf00;
+}
+
+.personal-badge {
+    background: #384d81;
+}
+
+.member-chart-container {
+    position: relative;
+    height: 270px;
+}
+
+.personal-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.personal-stat {
+    padding: 22px 12px;
+    border-radius: 4px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.personal-stat h3 {
+    margin: 0 0 16px;
+    font-size: 21px;
+}
+
+.personal-stat p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.fee-stat {
+    background: #cfeaf1;
+    color: #3897b2;
+}
+
+.assigned-stat {
+    background: #cff3ed;
+    color: #3ab9a6;
+}
+
+.shift-stat {
+    background: #ddd;
+    color: #333;
+}
+
+.member-fee-note {
+    margin-top: 20px;
+    color: #888;
+    font-size: 12px;
+}
+
+@media (max-width: 1200px) {
+    .member-report-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 800px) {
+    .member-stat-grid,
+    .personal-stat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member-dashboard-content {
+        padding: 15px;
+    }
+
+    .member-dashboard-welcome {
+        flex-wrap: wrap;
+    }
+}

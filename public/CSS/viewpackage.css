@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f2f4f5;
+    color: #34495e;
+    font-family: Arial, sans-serif;
+}
+
+.package-list-page {
+    margin-left: 190px; /* Matches your sidebar width */
+    min-height: 100vh;
+
+}
+
+.package-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 48px;
+    padding: 12px 25px;
+    border-bottom: 1px solid #e5e5e5;
+    background: white;
+    color: #999;
+    font-size: 13px;
+    margin-top: -20px; /* Adjust this value based on your topbar height */
+}
+
+.logout-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #555;
+    text-decoration: none;
+}
+
+.logout-link i {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #4718d9;
+    color: white;
+}
+
+.package-content {
+    padding: 25px 30px;
+}
+
+.package-welcome {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.welcome-icon {
+    padding: 8px 0;
+    color: #171717;
+    font-size: 85px;
+    transform: rotate(-10deg);
+}
+
+.package-welcome h1 {
+    margin: 0 0 6px;
+    font-size: 23px;
+}
+
+.package-welcome p {
+    margin: 0;
+    color: #999;
+    font-size: 13px;
+}
+
+.package-table-card {
+    padding: 22px;
+    border-radius: 5px;
+    background: white;
+    box-shadow: 0 3px 16px rgb(0 0 0 / 3%);
+}
+
+.table-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.table-heading h2 {
+    margin: 0;
+    font-size: 21px;
+}
+
+.heading-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50% 0 50% 50%;
+    background: #ffbf00;
+    color: white;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background: white;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(odd) {
+    background: #edfaff;
+}
+
+.edit-link,
+.delete-button {
+    display: inline-grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 3px;
+    background: transparent;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.edit-link {
+    color: #e65b45;
+}
+
+.delete-button {
+    color: #2110cc;
+}
+
+.edit-link:hover,
+.delete-button:hover {
+    transform: scale(1.15);
+}
+
+.edit-link:focus-visible,
+.delete-button:focus-visible,
+.logout-link:focus-visible {
+    outline: 2px solid #429aaa;
+    outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+    .package-content {
+        padding: 20px 15px;
+    }
+
+    .package-table-card {
+        padding: 15px;
+    }
+
+    .package-welcome {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .welcome-icon {
+        font-size: 60px;
+    }
+}

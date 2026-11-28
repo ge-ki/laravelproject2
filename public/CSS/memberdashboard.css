@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f5;
+}
+
+.member-page {
+    /* Set this to your actual sidebar width. */
+    margin-left: 190px;
+    min-height: 100vh;
+    color: #34495e;
+}
+
+.member-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 48px;
+    padding: 12px 25px;
+    border-bottom: 1px solid #e5e5e5;
+    background: white;
+    color: #999;
+    font-size: 13px;
+}
+
+.member-logout {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #555;
+    text-decoration: none;
+}
+
+.member-logout i {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #4718d9;
+    color: white;
+}
+
+.member-content {
+    padding: 25px 30px;
+}
+
+.member-welcome {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 65px;
+    margin-bottom: 25px;
+}
+
+.member-welcome-icon {
+    color: #222;
+    font-size: 55px;
+}
+
+.member-welcome h1 {
+    margin: 0 0 6px;
+    font-size: 23px;
+}
+
+.member-welcome p {
+    margin: 0;
+    color: #999;
+    font-size: 13px;
+}
+
+.member-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.member-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 14px;
+    min-height: 100px;
+    padding: 24px 20px;
+    border-radius: 4px;
+    background: white;
+    box-shadow: 0 3px 16px rgb(0 0 0 / 3%);
+    color: #888;
+    font-size: 12px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.member-card i {
+    font-size: 26px;
+}
+
+.member-add-icon {
+    color: #429aaa;
+}
+
+.member-view-icon {
+    color: #cc6658;
+}
+
+.member-approve-icon {
+    color: #b39a25;
+}
+
+.member-package-icon {
+    color: #389576;
+}
+
+.member-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 8%);
+}
+
+.member-card:focus-visible,
+.member-logout:focus-visible {
+    outline: 2px solid #429aaa;
+    outline-offset: 4px;
+}
+
+@media (max-width: 1100px) {
+    .member-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .member-content {
+        padding: 20px 15px;
+    }
+
+    .member-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .member-welcome {
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f5;
+    color: #34495e;
+}
+
+.add-member-page {
+    margin-left: 20px; /* Match your sidebar width */
+    min-height: 100vh;
+}
+
+.member-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 48px;
+    padding: 12px 25px;
+    background: white;
+    border-bottom: 1px solid #e5e5e5;
+    color: #999;
+    font-size: 13px;
+}
+
+.member-logout {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #555;
+    text-decoration: none;
+}
+
+.member-logout i {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #4718d9;
+    color: white;
+}
+
+.add-member-card {
+    margin: 40px 25px 25px;
+    padding: 22px;
+    border-radius: 5px;
+    background: white;
+    box-shadow: 0 3px 16px rgb(0 0 0 / 3%);
+}
+
+.member-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 32px;
+}
+
+.member-card-heading h1 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.member-heading-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 50% 0 50% 50%;
+    background: #ffbf00;
+    color: white;
+    font-size: 18px;
+}
+
+.member-field {
+    margin-bottom: 12px;
+}
+
+.member-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+    font-size: 14px;
+}
+
+.member-field input,
+.member-field select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 36px;
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+    color: #333;
+    font: inherit;
+    font-size: 13px;
+}
+
+.member-field input::placeholder {
+    color: #999;
+}
+
+.member-field input:focus,
+.member-field select:focus {
+    outline: 2px solid #429aaa;
+    outline-offset: 2px;
+}
+
+.member-save-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background: #449d50;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.member-save-button:hover {
+    background: #34813e;
+}
+
+.member-save-button:focus-visible,
+.member-logout:focus-visible {
+    outline: 2px solid #429aaa;
+    outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+    .add-member-card {
+        margin: 20px 12px;
+        padding: 20px 15px;
+    }
+
+    .member-topbar {
+        padding: 12px 15px;
+    }
+}

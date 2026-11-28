@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f5;
+    color: #34495e;
+}
+
+.main-content {
+    margin-left: 100px; /* Matches your existing sidebar */
+    min-height: 100vh;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 35px;
+    border-bottom: 1px solid #e5e5e5;
+    background: white;
+    color: #888;
+    padding-left:50px
+    
+}
+
+.logout-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #555;
+    text-decoration: none;
+}
+
+.logout-link i {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #4718d9;
+    color: white;
+}
+
+.trainer-content {
+    padding: 25px;
+}
+
+.welcome {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.welcome-icon {
+    padding: 10px 0;
+    font-size: 75px;
+    color: #171717;
+}
+
+.welcome h1 {
+    margin: 0 0 6px;
+    font-size: 23px;
+}
+
+.welcome p {
+    margin: 0;
+    color: #999;
+    font-size: 13px;
+}
+
+.table-card {
+    padding: 25px;
+    border-radius: 6px;
+    background: white;
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.table-heading h2 {
+    margin: 0;
+    font-size: 21px;
+}
+
+.heading-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50% 0 50% 50%;
+    background: #ffbf00;
+    color: white;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background: white;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(odd) {
+    background: #edfaff;
+}
+
+.profile-picture {
+    display: block;
+    width: 38px;
+    height: 44px;
+    margin: auto;
+    object-fit: cover;
+}
+
+.edit-link {
+    color: #ef634d;
+    font-size: 19px;
+}
+
+.delete-button {
+    padding: 5px;
+    border: none;
+    background: transparent;
+    color: #2715cc;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+.empty-message {
+    padding: 30px;
+    color: #888;
+}
+
+@media (max-width: 700px) {
+    .trainer-content {
+        padding: 15px;
+    }
+
+    .table-card {
+        padding: 15px;
+    }
+
+    .welcome {
+        gap: 15px;
+    }
+
+    .welcome-icon {
+        font-size: 45px;
+    }
+}

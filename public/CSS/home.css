@@ -1,0 +1,139 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+header{
+    text-decoration: none;
+    background-color:#264653;
+    display: flex;
+    padding-top:10px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    color: white;
+}
+
+body {
+	font-size: 20px; 
+	font-family: 'Montser1rat', sans-serif;
+}
+.div2{
+    display: flex;
+text-decoration: none;
+}
+.ul1{
+    display: flex;
+    text-decoration: none;
+    font-size: 18px;
+}
+.li{
+    text-decoration: none;
+}
+.ul1 a.aa,
+.ul1 a.aa1,
+.ul1 a.aa:visited,
+.ul1 a.aa1:visited,
+.ul1 a.aa1:hover,
+
+.ul1 a.aa:hover,
+.ul1 a.aa:active {
+    color: white;
+    text-decoration: none;
+}
+
+.ul1 button.aa1,
+.ul1 button.aa1:hover {
+    color: white;
+    text-decoration: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+.ul1 {
+    list-style: none;
+    padding-left: 30px;
+    margin: 0;
+}
+.li3{
+    padding-right: 20px;
+}
+.li4{
+    padding-right: 20px;
+}
+.li5{
+    padding-right: 20px;
+}
+.li7{
+    padding-left: 300px;
+}
+.ul1 a.aa,
+.ul1 button.aa1 {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.ul1 a.aa:hover,
+.ul1 button.aa1:hover {
+    color: white;
+    transform: scale(1.15);
+}
+.home-hero {
+    width: 100%;
+    background: #080b10;
+}
+
+.home-hero img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.home-introduction {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 35px 24px;
+}
+
+.home-introduction h1 {
+    margin: 0 0 15px;
+    color: #34495e;
+    font-size: 28px;
+}
+
+.home-introduction p {
+    margin: 0;
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.home-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: #f1f1f1;
+}
+
+.home-gallery img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+}
+
+@media (max-width: 650px) {
+    .home-hero img {
+        height: 240px;
+    }
+
+    .home-gallery {
+        grid-template-columns: 1fr;
+    }
+}
